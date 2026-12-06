@@ -17,10 +17,10 @@ public final class EverAdbCommand {
 	}
 
 	/**
-	 * Registers /everadb and its subcommands on the client command dispatcher.
+	 * Registers /adb and its subcommands on the client command dispatcher.
 	 */
 	public static void register(CommandDispatcher<FabricClientCommandSource> dispatcher) {
-		dispatcher.register(ClientCommands.literal("everadb")
+		dispatcher.register(ClientCommands.literal("adb")
 			.executes(ctx -> sendInfo(ctx.getSource()))
 			.then(ClientCommands.literal("info")
 				.executes(ctx -> sendInfo(ctx.getSource())))
@@ -41,7 +41,7 @@ public final class EverAdbCommand {
 	}
 
 	private static int sendHelp(FabricClientCommandSource source) {
-		source.sendFeedback(Component.literal("[EverADB] /everadb [info|help]")
+		source.sendFeedback(Component.literal("[EverADB] /adb [info|help]")
 			.withStyle(ChatFormatting.AQUA));
 		return Command.SINGLE_SUCCESS;
 	}
