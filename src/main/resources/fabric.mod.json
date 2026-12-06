@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "everadb",
+	"version": "${version}",
+	"name": "EverADB",
+	"description": "Simple client-side admin and command debugging mod for Minecraft 26.2.",
+	"authors": [
+		"Gemini 4 Hydrogen and Everbreacks"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.everbreacks.everadb.EverAdbClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

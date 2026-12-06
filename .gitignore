@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# OS
+.DS_Store
+
+# Fabric
+run/
+
+# Java / Logs
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Built jars
+everadb-*.jar
